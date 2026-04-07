@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web3-seo.pages.dev/sitemap.xml
